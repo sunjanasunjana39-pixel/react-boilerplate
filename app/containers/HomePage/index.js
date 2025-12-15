@@ -32,6 +32,7 @@ import { changeUsername } from './actions';
 import { makeSelectUsername } from './selectors';
 import reducer from './reducer';
 import saga from './saga';
+import TopHeader from '../../components/TopHeader/my-header';
 
 const key = 'home';
 
@@ -59,6 +60,7 @@ export function HomePage({
 
   return (
     <article>
+      <TopHeader />
       <Helmet>
         <title>Home Page</title>
         <meta
